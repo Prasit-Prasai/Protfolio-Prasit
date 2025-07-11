@@ -1,5 +1,4 @@
 import styles from './HeroStyles.module.css';
-import heroImg from '../../assets/nikhilheropic.png';
 import sun from '../../assets/sun.svg';
 import moon from '../../assets/moon.svg';
 import twitterLight from '../../assets/twitter-light.svg';
@@ -23,7 +22,7 @@ function Hero() {
     <section id="hero" className={styles.container}>
       <div className={styles.colorModeContainer}>
         <img
-          src={heroImg}
+          src={"https://media.licdn.com/dms/image/v2/D5603AQF2cUvkJDgZEg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1719542323336?e=1757548800&v=beta&t=wK3reM8KvzZKqUBIZmyZIwR7I3D9oYBhY9rWxQCN7lQ"}
           className={styles.hero}
           alt="Profile picture"
         />
@@ -36,24 +35,22 @@ function Hero() {
       </div>
       <div className={styles.info}>
         <h1>
-          Nikhil
+          Prasit
           <br />
-          Uprety
+          Prasai
         </h1>
-        <h2>Web Developer</h2>
+        <h2>Web Developer , Business Enthusiast</h2>
         <span>
-          <a href="https://x.com/NikhilUprety" target="_blank">
-            <img src={twitterIcon} alt="Twitter icon" />
-          </a>
-          <a href="https://github.com/NikhilUprety" target="_blank">
+          
+          <a href="https://github.com/Prasit-Prasai" target="_blank">
             <img src={githubIcon} alt="Github icon" />
           </a>
-          <a href="https://www.linkedin.com/in/nikhil-uprety-45a2a2232/" target="_blank">
+          <a href="https://www.linkedin.com/in/prasaiprasit/" target="_blank">
             <img src={linkedinIcon} alt="Linkedin icon" />
           </a>
         </span>
         <p className={styles.description}>
-        I’m a passionate web developer with a focus on .NET, always eager to learn new technologies and expand my skills.
+        I’m a passionate web developer with a focus on .NET, always eager to learn new technologies and expand my skills. 
         </p>
         <a href={CV} download>
           <button className="hover">Resume</button>
